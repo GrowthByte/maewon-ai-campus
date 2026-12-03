@@ -10,7 +10,7 @@
 <style>
 /* VOICE: 초대장처럼 밝고 친근하게, 그러나 학교 공식 기록답게 정확하게
    IDEA: 한 해의 행사가 부스로 늘어선 '매원 AI 캠퍼스' 게임 지도 — 길을 따라 3월에서 12월로 걸어간다
-   PICTURE: 탑다운 캠퍼스 맵 위의 아바타, 지붕 색으로 영역을 구분한 부스 19개, 끝에 성과발표회 무대
+   PICTURE: 탑다운 캠퍼스 맵 위의 아바타, 지붕 색으로 영역을 구분한 부스 20개, 끝에 성과발표회 무대
    COLOUR/TYPE: 잔디 #9fd47a 바탕·아스팔트 길, About AI 코발트 / With AI 코랄 / All for AI 해바라기 / 기반 슬레이트, Jua + Noto Sans KR
    LAYOUT: 상단 얇은 바(제목·초대 정보·목록), 화면 전체 맵, 부스 입장 시 전체 화면 세부 페이지 */
 :root{color-scheme:light dark;--bg:light-dark(#f6f7f2,#11161b);--ink:light-dark(#1b232b,#eef2f4);--sub:light-dark(#5a6670,#a7b3bc);--card:light-dark(#fff,#1b232b);--line:light-dark(#e3e7e0,#2a343d);
@@ -215,6 +215,9 @@ const E=[
 {id:'vibe',z:'with',m:'8월',d:'2026-08-05',date:'2026. 8. 5.(수) 10:00~13:00',t:'생성형 AI 바이브코딩 교원 연수',where:'본교',who:'본교 교사 희망자',
  lead:'AI 기반 수업을 위해 생성형 인공지능으로 직접 프로그램을 만들어 보는 교원 연수입니다.',
  pts:['생성형 AI를 활용한 바이브코딩 실습','교과 수업에 바로 쓰는 도구 만들기'],img:['vibe1','vibe2']},
+{id:'ncrc',z:'about',m:'8~10월',d:'2026-08-20',date:'2026. 8. 20. ~ 10. 18.(예선 7라운드)',t:'NAVER CONNECT Robotics Cup 2026',where:'온라인 · Isaac Sim 시뮬레이션',who:'매원고 스타포스 팀 3명',
+ lead:'보상 함수를 직접 바꿔 가며 휴머노이드(Unitree H1)와 사족보행(Unitree Go2) 로봇의 걸음을 강화학습으로 다듬었습니다. 5라운드에서 106팀 중 1위를 기록했습니다.',
+ pts:['예선 7개 라운드 모두 제출, 5라운드 1위(106팀 중)','학습 44회 · GPU 88시간, 보상 설정을 바꾼 실험 28회','낙상 벌점·발 들기·관절 한계 등 보상 항목 13종 직접 조정','사전→사후 자기평가 「지금 할 수 있는 것」 3.2 → 4.1점'],vid:[['ncrc_v1','휴머노이드 · 첫 학습(8. 20.) · 거친 요철'],['ncrc_v2','휴머노이드 · 마지막 학습(10. 18.) · 완만한 경사'],['ncrc_v3','사족보행 · 첫 학습(9. 6.) · 전진'],['ncrc_v4','사족보행 · 후반 학습(10. 4.) · 거친 요철']],img:['ncrc1','ncrc2','ncrc3']},
 {id:'moon',z:'all',m:'8월',d:'2026-08-26',date:'2026. 8. 26.(수) 16:10~18:10',t:'서울대 문병로 교수 초청 특강',where:'본교 시청각실',who:'교내외 교사·학부모 40명',
  lead:'「AI 시대에 필요한 교육」을 주제로 서울대학교 컴퓨터공학부 문병로 교수를 모신 특강을 관내 교사와 학부모에게 열었습니다.',
  pts:['인공지능 기술의 현재와 미래, 사회 변화의 이해','AI 시대에 필요한 창의적 사고와 문제 해결 역량','자녀의 적성과 역량을 고려한 진로·진학 지도 방향'],img:['moon1','moon2','moon3','moon4','moonP1']},
@@ -256,7 +259,7 @@ const E=[
  pts:['생성형 AI 실습','AI로 자녀의 관심 분야 탐구 주제 찾기','AI 윤리와 학업 활용 시 유의사항'],img:['parent1','parent2']},
 {id:'middle',z:'all',m:'11월',d:'2026-11-28',date:'2026. 11. 28.(토) 09:00~16:30',t:'중학생 대상 인공지능 캠프',where:'본교 AI·Computer LAB',who:'수원 관내 중학교 3학년 20명',
  lead:'AI중점학교의 성과를 지역 중학생과 나눕니다. 규칙기반 인공지능 로봇으로 AI가 판단하고 움직이는 원리를 체험합니다.',
- pts:['센서 입력 → 규칙 판단 → 동작 출력 흐름 설계','규칙기반 AI의 장점과 한계 탐구','학습기반 인공지능으로 이어지는 AI 소양'],img:['middleP1']},
+ pts:['센서 입력 → 규칙 판단 → 동작 출력 흐름 설계','규칙기반 AI의 장점과 한계 탐구','학습기반 인공지능으로 이어지는 AI 소양'],img:['middle1','middle2','middle3','middle4','middle5','middle6','middleP1']},
 {id:'show',z:'base',m:'12월',d:'2026-12-11',date:'2026. 12. 11.(금) 14:00~17:00',t:'2026 성과발표회',where:'수원컨벤션센터 4층',who:'교직원, 학생·학부모 대표, 학교운영위원회, 교육청 및 관내 교직원',big:1,
  lead:'AI중점학교·AI교육 코디네이터·디지털 튜터·디지털 창의역량 실천학교의 1년 성과를 함께 나누는 자리입니다. 여러분을 초대합니다.',
  pts:['1년간의 운영 성과와 우수 사례 발표','학생 AI 활동 성과와 교사 역량 강화 사례 발표','차년도 AI 교육 운영 방향 공유'],img:[]},
@@ -265,10 +268,10 @@ const E=[
  pts:['KOISTUDY 온라인 저지로 문제 풀이·자동 채점','알고리즘의 적절성, 코드 정확성과 효율성까지 평가','외부 SW·알고리즘 전문가 멘토링'],img:[]}
 ];
 // positions along a serpentine road
-const P=[[300,1460],[640,1460],[980,1460],[1320,1460],[1660,1460],[2080,1180],
+const P=[[260,1460],[560,1460],[860,1460],[1160,1460],[1460,1460],[1760,1460],[2080,1180],
  [1840,960],[1500,960],[1160,960],[820,960],[480,960],
  [300,560],[600,560],[900,560],[1200,560],[1500,560],[1800,560],[2130,560],[2460,560]];
-const TEASE={"declare": "모든 게 여기서 시작됐대! 첫날엔 무슨 일이?", "deepdive": "8주 동안 AI를 파고들었다고? 결과물이 궁금해!", "vibe": "코딩을 몰라도 AI로 프로그램을 만든다고?", "moon": "서울대 교수님이 말한 AI 시대의 교육은?", "teacher": "선생님들도 공부 중! 무슨 연수였을까?", "lab": "낡은 컴퓨터실이 이렇게 바뀌었다고?!", "dept": "11개 부서가 모두 AI를? 어떻게 썼을까", "math": "수학을 코드로 시뮬레이션한다고?", "farm": "빨강·초록·파랑 빛, 식물은 어떤 색을 좋아할까?", "claude": "AI랑 대화하면서 코딩하는 연수래!", "nlp": "AI가 글의 속마음도 읽을 수 있을까?", "fusion": "레고로 인공지능을 배운다고?", "car": "스스로 길을 찾는 자동차를 직접 만들었대!", "expo": "동아리가 직접 만든 체험 부스가 7개나!", "maker": "15개 학교 148명이 사흘 동안 만든 건?", "parent": "부모님도 AI 수업을 듣는대!", "middle": "중학생들이 AI 로봇을 움직인대!", "show": "1년의 이야기가 여기서 공개돼요. 와 보실래요?", "code": "두 학교가 코딩으로 맞붙는다! 누가 이길까?"};
+const TEASE={"declare": "모든 게 여기서 시작됐대! 첫날엔 무슨 일이?", "deepdive": "8주 동안 AI를 파고들었다고? 결과물이 궁금해!", "vibe": "코딩을 몰라도 AI로 프로그램을 만든다고?", "ncrc": "로봇에게 걷는 법을 가르쳐 전국 1위를?!", "moon": "서울대 교수님이 말한 AI 시대의 교육은?", "teacher": "선생님들도 공부 중! 무슨 연수였을까?", "lab": "낡은 컴퓨터실이 이렇게 바뀌었다고?!", "dept": "11개 부서가 모두 AI를? 어떻게 썼을까", "math": "수학을 코드로 시뮬레이션한다고?", "farm": "빨강·초록·파랑 빛, 식물은 어떤 색을 좋아할까?", "claude": "AI랑 대화하면서 코딩하는 연수래!", "nlp": "AI가 글의 속마음도 읽을 수 있을까?", "fusion": "레고로 인공지능을 배운다고?", "car": "스스로 길을 찾는 자동차를 직접 만들었대!", "expo": "동아리가 직접 만든 체험 부스가 7개나!", "maker": "15개 학교 148명이 사흘 동안 만든 건?", "parent": "부모님도 AI 수업을 듣는대!", "middle": "중학생들이 AI 로봇을 움직인대!", "show": "1년의 이야기가 여기서 공개돼요. 와 보실래요?", "code": "두 학교가 코딩으로 맞붙는다! 누가 이길까?"};
 const W=2600,H=1700,today=new Date(new Date().toDateString());
 const $=s=>document.querySelector(s),world=$('#world'),view=$('#view');
 const isSoon=e=>new Date(e.d+'T00:00')>today;
@@ -340,9 +343,10 @@ function render(){const id=location.hash.slice(1),i=E.findIndex(e=>e.id===id);
  <div class="hero${e.img[0]?'':' ph'}" style="${e.img[0]?`background-image:url(img/${e.img[0]}.jpg)`:''}"><div class="cap"><span class="chip">${Z[e.z][0]}</span>${s?`<span class="chip s">예정 · D-${dday(e)}</span>`:''}<h2>${e.t}</h2><div style="margin-top:6px;font-weight:500">${e.date}</div></div></div>
  <div class="body"><div><p class="lead">${e.lead}</p><ul>${e.pts.map(p=>`<li>${p}</li>`).join('')}</ul></div>
  <div class="facts"><dl><dt>일시</dt><dd>${e.date}</dd><dt>장소</dt><dd>${e.where}</dd><dt>대상</dt><dd>${e.who}</dd><dt>영역</dt><dd>${Z[e.z][0]}</dd></dl></div></div>
+ ${e.vid?`<div class="gal"><h3>학습 영상 · 처음과 나중</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(max(260px,40%),1fr));gap:12px">${e.vid.map(([f,c])=>`<figure style="margin:0"><video src="vid/${f}.mp4" poster="vid/${f}.jpg" controls autoplay muted loop playsinline preload="auto" style="width:100%;aspect-ratio:16/9;border-radius:12px;background:#000;display:block" aria-label="${c}"></video><figcaption style="font-size:14px;opacity:.75;margin-top:6px">${c}</figcaption></figure>`).join('')}</div></div>`:''}
  ${e.img.length?`<div class="gal"><h3>현장 사진</h3><div class="grid">${e.img.map((m,j)=>`<button data-lb="${j}" aria-label="사진 ${j+1} 크게 보기"><img src="img/${m}.jpg" alt="${e.t} 사진 ${j+1}" loading="lazy"></button>`).join('')}</div></div>`:''}
  <div class="nav2">${pv?`<button class="btn" data-go2="${pv.id}"><small>← 이전 부스</small>${pv.t}</button>`:''}${nx?`<button class="btn" data-go2="${nx.id}" style="text-align:end"><small>다음 부스 →</small>${nx.t}</button>`:''}</div>`;
- room.classList.add('open');room.scrollTop=0;room.focus?.();
+ room.classList.add('open');room.querySelectorAll('video').forEach(v=>{v.muted=true;v.play().catch(()=>{})});room.scrollTop=0;room.focus?.();
  room.querySelector('#back').onclick=()=>{location.hash=''};
  room.querySelectorAll('[data-go2]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.go2});
  room.querySelectorAll('[data-lb]').forEach(b=>b.onclick=()=>lbOpen(e.img,+b.dataset.lb));
